@@ -176,35 +176,9 @@ html, body {
     box-shadow: 0 10px 24px rgba(239, 68, 68, 0.3);
 }
 
-.button-back {
-    position: fixed;
-    bottom: 2rem;
-    left: 2rem;
-}
-
-#backtotop {
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    background-color: #1e1e33;
-    border: 2px solid #ffd700;
-    color: #ffd700;
-    font-size: 1.4rem;
-    font-weight: 700;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-#backtotop:hover {
-    background-color: #ffd700;
-    color: #12121f;
-    transform: translateY(-3px);
-}
 
 .footer {
-    margin-top: auto;
+    margin-top: 420px;
     background-color: #17172a;
     border-top: 3px solid #ffd700;
     padding: 1.4rem 3rem;

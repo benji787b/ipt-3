@@ -7,4 +7,4 @@ git pull
 
 
 cd ipt-3-raji   
-git status
+git status 
