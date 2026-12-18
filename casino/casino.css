@@ -202,3 +202,25 @@ html, body {
     color: #12121f;
     transform: translateY(-3px);
 }
+
+.footer {
+    margin-top: auto;
+    background-color: #17172a;
+    border-top: 3px solid #ffd700;
+    padding: 1.4rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1rem;
+    color: #b3b3c6;
+}
+
+.footer-link {
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.footer-link:hover {
+    color: #ffffff;
+}

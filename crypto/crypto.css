@@ -64,15 +64,44 @@ body { margin: 0; background: #12121f; }
 #crypto-chip dd { margin: 0; text-align: right; overflow-wrap: anywhere; }
 @media (max-width: 730px) { #crypto-chip .grid { grid-template-columns: minmax(0, 1fr); } }
 /* ===== Topbar (wie auf der Home-Seite): Home links, Guthaben rechts ===== */
+/* ===== Topbar ===== */
 .topbar {
-  display: flex; justify-content: space-between; align-items: center;
-  background: #17172a; border-bottom: 2px solid #ffd700;
-  padding: 1rem clamp(16px, 4vw, 44px);
-  font: 18px/1.5 system-ui, sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #17172a;
+    border-bottom: 5px solid #ffd700;
+    padding: 1.4rem 3rem;
+    font-size: 1.2rem;
 }
-.topbar .home-link { color: #b3b3c6; font-weight: 500; text-decoration: none; }
-.topbar .home-link:hover { color: #ffd700; }
-.topbar .guthaben-value { color: #4ade80; font-weight: 700; font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+
+.left-group {
+    display: flex;
+    gap: 2rem;
+}
+
+.guthaben-group {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.home-link, .Casino-button {
+    color: #ffd700;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.guthaben-label {
+    color: #ffd700;
+    font-weight: 500;
+}
+
+.guthaben-value {
+    color: #4ade80;
+    font-weight: 700;
+    font-size: 1.4rem;
+}
 
 .footer {
   background: #17172a; border-top: 3px solid #ffd700; color: #b3b3c6;
