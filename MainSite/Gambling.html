@@ -12,7 +12,7 @@
 
         <div class="topbar">
             <a href="Gambling.html" class="home-link">Home</a>
-            <span class="guthaben-value" id="guthabenAnzeige">1'200 CHF</span>
+            <span class="guthaben-value" id="guthabenAnzeige">1'200.00 CHF</span>
         </div>
 
         <div class="content">
@@ -31,38 +31,43 @@
             </div>
 
             <div class="kurs-grid">
-                <div class="kurs-box">
-                    <span class="kurs-name">Bitcoin</span>
-                    <svg viewBox="0 0 200 100" class="kurs-chart" preserveAspectRatio="none">
-                        <polyline points="10,80 60,78 100,60 140,40 190,15" />
-                    </svg>
+                <div class="kurs-box" data-coin="btc-bitcoin">
+                    <div class="kurs-head">
+                        <span class="kurs-name">Bitcoin</span>
+                        <span class="kurs-preis"><b data-price>–</b><small data-change></small></span>
+                    </div>
+                    <svg viewBox="0 0 200 100" class="kurs-chart" preserveAspectRatio="none" role="img" aria-label="Bitcoin Kursverlauf 7 Tage"></svg>
                 </div>
 
-                <div class="kurs-box">
-                    <span class="kurs-name">Ethereum</span>
-                    <svg viewBox="0 0 200 100" class="kurs-chart" preserveAspectRatio="none">
-                        <polyline points="10,40 45,75 80,60 110,80 145,35 190,20" />
-                    </svg>
+                <div class="kurs-box" data-coin="eth-ethereum">
+                    <div class="kurs-head">
+                        <span class="kurs-name">Ethereum</span>
+                        <span class="kurs-preis"><b data-price>–</b><small data-change></small></span>
+                    </div>
+                    <svg viewBox="0 0 200 100" class="kurs-chart" preserveAspectRatio="none" role="img" aria-label="Ethereum Kursverlauf 7 Tage"></svg>
                 </div>
 
-                <div class="kurs-box">
-                    <span class="kurs-name">BNB</span>
-                    <svg viewBox="0 0 200 100" class="kurs-chart" preserveAspectRatio="none">
-                        <polyline points="10,20 35,85 60,30 90,70 115,25 140,90 165,45 190,25" />
-                    </svg>
+                <div class="kurs-box" data-coin="bnb-binance-coin">
+                    <div class="kurs-head">
+                        <span class="kurs-name">BNB</span>
+                        <span class="kurs-preis"><b data-price>–</b><small data-change></small></span>
+                    </div>
+                    <svg viewBox="0 0 200 100" class="kurs-chart" preserveAspectRatio="none" role="img" aria-label="BNB Kursverlauf 7 Tage"></svg>
                 </div>
             </div>
+            <p class="kurs-status" id="kursStatus">Kurse werden geladen …</p>
 
         </div>
 
     </div>
 
     <script src="../shared-balance.js"></script>
+    <script src="gambling.js"></script>
 
     <footer class="footer">
-    <p>&copy; 2026 CryptoChip – Ein Schulprojekt. Kein echtes Geld.</p>
-    <a href="mailto:benjaminphilippe_torospigeon@sluz.ch" class="footer-link">Kontakt</a>
-</footer>
+        <p>&copy; 2026 CryptoChip – Ein Schulprojekt. Kein echtes Geld.</p>
+        <a href="mailto:benjaminphilippe_torospigeon@sluz.ch" class="footer-link">Kontakt</a>
+    </footer>
 
 </body>
 </html>
